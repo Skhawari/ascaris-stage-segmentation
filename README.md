@@ -115,18 +115,18 @@ For high-precision biological analysis, manual review is recommended.
 
 ## Author
 
-Sajjad Khawari  
-Master of Science Bioinformatic
-Freie Universität Berlin
-Email: s.khawari@fu-berlin.de
+- Sajjad Khawari  
+- Master of Science Bioinformatic
+- Freie Universität Berlin
+- Email: s.khawari@fu-berlin.de
 
 ---
 
 ## Project Context
 
-This project is part of the Nostra-Omics initiative:
+- This project is part of the Nostra-Omics initiative:
 
-https://nostra-omics.com/
+- https://nostra-omics.com/
 
 ---
 
