@@ -1,0 +1,7 @@
+=== Summary ===
+L3 alive            : 45
+L3 dead             : 21
+1 cell stage        : 33
+Pre-larvae stage    : 12
+------------------------
+Total objects: 111
