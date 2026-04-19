@@ -40,7 +40,7 @@ The model predicts the following classes:
 - 2 cell stage  
 - 3 cell stage  
 - 4 cell stage  
-- >4 cell stage  
+- '>4 cell stage'  
 - Bean shaped stage  
 - Pre-larvae stage  
 
